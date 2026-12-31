@@ -52,5 +52,5 @@ Set `GEMINI_API_KEY` or `GROQ_API_KEY` as an environment variable or a Streamlit
 - The simulations are teaching models, not exact physics.
 
 ## Author
-**Rafeeq Shah**, Mechanical Engineer
+**Sayyed Muhammad Rafeeq Shah**, Mechanical Engineer
 HEC-NCEAC & PEC Generative and Agentic AI Training (Pak Angels, ASPIRE Pakistan)
