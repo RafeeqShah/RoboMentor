@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220"><style>
+text{font-family:Segoe UI,Arial,sans-serif;fill:#fff}.f{animation:f 3s ease-in-out infinite}
+.e{animation:k 4s infinite;transform-origin:110px 96px}.a{animation:p 1.2s infinite}
+.w{animation:v 1.4s ease-in-out infinite;transform-origin:155px 140px}.g{animation:s 9s linear infinite;transform-origin:820px 60px}
+.t{animation:in 1.5s ease-out both}
+@keyframes f{50%{transform:translateY(-8px)}}@keyframes k{94%{transform:scaleY(.1)}}@keyframes p{50%{opacity:.2}}
+@keyframes v{50%{transform:rotate(-35deg)}}@keyframes s{to{transform:rotate(360deg)}}@keyframes in{from{opacity:0;transform:translateX(40px)}}
+</style><rect width="900" height="220" rx="20" fill="#0b1224"/>
+<circle class="g" cx="820" cy="60" r="38" fill="none" stroke="#3b82f6" stroke-width="10" stroke-dasharray="14 10"/>
+<g class="f"><path d="M110 62V42" stroke="#94a3b8" stroke-width="5"/><circle class="a" cx="110" cy="38" r="9" fill="#f59e0b"/>
+<rect x="62" y="62" width="96" height="64" rx="24" fill="#3b82f6"/><rect x="74" y="76" width="72" height="38" rx="16" fill="#0f172a"/>
+<g class="e" fill="#67e8f9"><circle cx="94" cy="96" r="9"/><circle cx="126" cy="96" r="9"/></g>
+<rect x="78" y="132" width="64" height="38" rx="14" fill="#2563eb"/><circle cx="110" cy="151" r="8" fill="#f59e0b"/>
+<path class="w" d="M145 142l24-18" stroke="#94a3b8" stroke-width="9" stroke-linecap="round"/><rect x="70" y="176" width="80" height="18" rx="9" fill="#475569"/></g>
+<g class="t"><text x="220" y="100" font-size="56" font-weight="700">RoboMentor</text>
+<text x="223" y="138" font-size="22" style="fill:#14b8a6">Learn it, then build it.</text>
+<text x="223" y="170" font-size="17" style="fill:#cbd5e1">An AI-powered robotics learning and build companion</text></g></svg>
